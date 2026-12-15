@@ -4,3 +4,33 @@
 @media(max-width:480px){.wrap{width:calc(100% - 28px)}.nav-row{gap:8px}.nav-actions{gap:2px}.hero h1{font-size:37px}.hero h1 br{display:none}.hero-copy>p{line-height:1.6}.actions{gap:8px}.actions .btn{font-size:13px;padding-inline:15px}.phones{gap:5px;padding:9px 0}.phone{border-radius:14px;padding:2px}.phone img{border-radius:11px}.phone::after{inset:1px}.features{gap:10px;grid-template-columns:1fr;margin-top:14px}.feature{padding:16px;align-items:center}.feature h2{margin-top:0}.feature-icon{width:44px;height:44px}.feature p{font-size:13px}.showcase-screens{grid-template-columns:repeat(5,132px)}.demo-step{padding:15px;gap:12px}.demo-step strong{font-size:17px}.demo-step small{font-size:13px}.demo-visual{padding:15px;gap:14px}.demo-description h3{font-size:19px}.demo-description p{font-size:12px}.demo-description .kicker{font-size:10px}.demo-phone{border-width:4px;border-radius:18px;width:45%}.text-btn{font-size:12px}.more-grid{gap:10px}.screen-tile span{font-size:10px}.screen-tile img{border-radius:10px}.footer-tag{font-size:11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 .about-grid>*{min-width:0}.about img{max-width:100%;width:100%}.showcase-screens{min-width:0}.demo-description{min-width:0}@media(max-width:780px){.about img{max-width:min(540px,100%)}.about-grid,.showcase,.demo-layout{grid-template-columns:minmax(0,1fr)}}
+
+/* SARA motion: preserve the original layout and copy. */
+:root{--sara-ease:cubic-bezier(.22,1,.36,1)}
+.sara-opening .hero h1 span svg path{animation:sara-underline 780ms var(--sara-ease) 850ms both;stroke-dasharray:210;stroke-dashoffset:0}
+@keyframes sara-underline{from{stroke-dashoffset:210}to{stroke-dashoffset:0}}
+.header{transition:box-shadow 260ms ease}
+.header.sara-scrolled{box-shadow:0 5px 22px #10372c0b}
+.btn{transition:background 220ms ease,transform 280ms var(--sara-ease),box-shadow 280ms var(--sara-ease)}
+.phone{transition:transform 480ms var(--sara-ease),box-shadow 360ms var(--sara-ease)}
+.screen-tile img{transition:transform 420ms var(--sara-ease),box-shadow 360ms var(--sara-ease)}
+.feature,.demo-step{transition:transform 320ms var(--sara-ease),box-shadow 320ms var(--sara-ease),border-color 220ms ease,background 220ms ease}
+.nav-row nav a{transition:background 220ms ease,color 220ms ease}
+summary span{transition:transform 260ms var(--sara-ease)}
+@media(hover:hover) and (pointer:fine){
+ .btn.primary:hover{box-shadow:0 9px 22px #125e4d25}
+ .feature:hover{transform:translateY(-4px);border-color:#cddfd3;box-shadow:0 12px 26px #143f2d10}
+ .phone:hover{box-shadow:0 24px 28px -14px #14392b85,0 2px 3px #183c2d38}
+ .demo-step:hover{transform:translateY(-2px);box-shadow:0 7px 18px #143f2d09}
+}
+.sara-motion dialog[open]{animation:sara-dialog-in 300ms var(--sara-ease) both}
+.sara-motion dialog[open]::backdrop{animation:sara-backdrop-in 220ms ease both}
+@keyframes sara-dialog-in{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes sara-backdrop-in{from{opacity:0}to{opacity:1}}
+/* Splash-to-hero continuity. No overlay intercepts navigation. */
+.sara-splash-stage{position:fixed;inset:0;z-index:90;background:#f8faf8;pointer-events:none;overflow:hidden}
+.sara-splash-card{position:absolute;top:50%;left:50%;border:1px solid #7e9589;background:linear-gradient(115deg,#e6ece8,#fff 45%,#98aba0);padding:5px;border-radius:clamp(15px,2.2vw,32px);box-shadow:0 24px 45px -12px #14392b45;overflow:hidden}
+.sara-splash-card img{width:100%;height:100%;object-fit:cover;border-radius:clamp(11px,1.8vw,26px)}
+@media(max-width:780px){.sara-splash-card{padding:3px;border-radius:20px}.sara-splash-card img{border-radius:16px}}
+@media(max-width:480px){.sara-splash-card{padding:2px;border-radius:14px}.sara-splash-card img{border-radius:11px}}
+@media(prefers-reduced-motion:reduce){.sara-splash-stage{display:none!important}.sara-opening .hero h1 span svg path{animation:none!important;stroke-dashoffset:0}.feature:hover,.demo-step:hover,.btn:hover,.screen-tile:hover img{transform:none}.phone:hover{transform:rotate(-4deg) translateY(13px)}.phone:nth-child(2):hover{transform:rotate(-3deg) translateY(-15px)}.phone:nth-child(3):hover{transform:rotate(3deg) translateY(10px)}.phone:nth-child(4):hover{transform:rotate(3deg) translateY(-13px)}}
