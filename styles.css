@@ -34,3 +34,12 @@ summary span{transition:transform 260ms var(--sara-ease)}
 @media(max-width:780px){.sara-splash-card{padding:3px;border-radius:20px}.sara-splash-card img{border-radius:16px}}
 @media(max-width:480px){.sara-splash-card{padding:2px;border-radius:14px}.sara-splash-card img{border-radius:11px}}
 @media(prefers-reduced-motion:reduce){.sara-splash-stage{display:none!important}.sara-opening .hero h1 span svg path{animation:none!important;stroke-dashoffset:0}.feature:hover,.demo-step:hover,.btn:hover,.screen-tile:hover img{transform:none}.phone:hover{transform:rotate(-4deg) translateY(13px)}.phone:nth-child(2):hover{transform:rotate(-3deg) translateY(-15px)}.phone:nth-child(3):hover{transform:rotate(3deg) translateY(10px)}.phone:nth-child(4):hover{transform:rotate(3deg) translateY(-13px)}}
+
+/* SARA brand typography — Saira */
+:root { --font-sara: 'Saira', system-ui, sans-serif; }
+body { font-family: var(--font-sara); }
+button, input, select, textarea { font-family: inherit; }
+.brand img { display:block; width:auto; height:30px; max-width:none; }
+.footer .brand img { width:auto; height:24px; }
+@media (max-width:780px) { .nav-row .brand img { width:auto; height:26px; } }
+@media (max-width:480px) { .nav-row .brand img { height:23px; } }
