@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://heysara-ai.my.id/sitemap.xml

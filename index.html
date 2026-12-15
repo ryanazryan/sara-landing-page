@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#125e4d">
+    <meta name="description"
+        content="SARA — asisten perencanaan aktivitas berbasis AI. Atur jadwal, tinjau draft, dan kelola pengingat. SARA Mobile v1.0.0 tersedia untuk tester Android.">
+    <link rel="canonical" href="https://heysara-ai.my.id/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="SARA — Hari lebih teratur, pikiran lebih ringan">
+    <meta property="og:description"
+        content="Asisten aktivitas dan perencanaan AI. Coba SARA Mobile v1.0.0 melalui akses tester Android.">
+    <meta property="og:url" content="https://heysara-ai.my.id/">
+    <meta property="og:image" content="https://heysara-ai.my.id/assets/og.webp">
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+    <title>SARA</title>
+</head>
+
+<body><a class="skip" href="#main">Langsung ke konten</a>
+    <header id="beranda" class="header">
+        <div class="wrap nav-row"><a class="brand" href="#beranda" aria-label="SARA — Beranda"><img
+                    src="assets/logo.svg" width="35" height="35" alt=""><span>SARA</span></a>
+            <nav id="site-nav" aria-label="Navigasi utama"><a href="#beranda">Beranda</a><a href="#fitur">Fitur</a><a
+                    href="#cara-kerja">Cara Kerja</a><a href="#tentang">Tentang SARA</a><a href="#faq">FAQ</a></nav>
+            <div class="nav-actions"><a class="btn primary"
+                    href="https://appdistribution.firebase.google.com/testerapps/1:828588796524:android:674e24a5fc56f6b320c649/releases/50hdf5uqon3u0?utm_source=firebase-console"
+                    target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" />
+                    </svg>Download Aplikasi</a><button id="menu-toggle" class="menu-toggle" type="button"
+                    aria-expanded="false" aria-controls="site-nav" aria-label="Buka menu"><svg class="icon"
+                        aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 6h16M4 12h16M4 18h16" />
+                    </svg></button></div>
+        </div>
+    </header>
+    <main id="main">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-wash" aria-hidden="true"></div>
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <h1 id="hero-title">Hari lebih teratur,<br> pikiran lebih <span>ringan<svg viewBox="0 0 180 16"
+                                preserveAspectRatio="none" aria-hidden="true">
+                                <path d="M3 12 Q75 -4 176 7" stroke="#65bfa3" stroke-width="6" fill="none"
+                                    stroke-linecap="round" />
+                            </svg></span></h1>
+                    <p>SARA membantu kamu merencanakan aktivitas, mengatur pengingat, dan tetap fokus dengan dukungan
+                        asisten AI yang personal dan mudah digunakan.</p>
+                    <div class="actions"><a class="btn primary"
+                            href="https://appdistribution.firebase.google.com/testerapps/1:828588796524:android:674e24a5fc56f6b320c649/releases/50hdf5uqon3u0?utm_source=firebase-console"
+                            target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" />
+                            </svg>Download Aplikasi</a><a class="btn outline" href="#cara-kerja"><svg class="icon"
+                                aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m8 5 12 7-12 7Z" />
+                            </svg> Lihat Demo</a></div>
+                </div>
+                <div class="hero-art" aria-label="Empat tampilan desain aplikasi SARA"><svg class="botanical"
+                        viewBox="0 0 720 480" aria-hidden="true">
+                        <g fill="#b4d7c6">
+                            <path d="M580 435Q595 230 692 81" fill="none" stroke="#8fbaa5" stroke-width="3" />
+                            <path
+                                d="M629 260Q623 156 704 115Q706 222 629 260M612 315Q540 268 542 200Q625 220 612 315M664 189Q651 91 709 55Q728 135 664 189M596 369Q652 285 716 291Q698 365 596 369" />
+                            <path d="M71 442Q61 344 9 277" fill="none" stroke="#8fbaa5" stroke-width="3" />
+                            <path d="M47 353Q4 351 0 291Q59 294 47 353M59 394Q100 327 137 333Q129 385 59 394" />
+                        </g>
+                    </svg>
+                    <div class="phones"><button class="phone" type="button" data-screen="splash"
+                            aria-label="Perbesar Splash"><img src="assets/screens/splash.webp"
+                                alt="Prototipe Splash SARA" width="780" height="1688" fetchpriority=high
+                                decoding="async"></button><button class="phone" type="button" data-screen="welcome"
+                            aria-label="Perbesar Welcome"><img src="assets/screens/welcome.webp"
+                                alt="Prototipe Welcome SARA" width="780" height="1688" fetchpriority=high
+                                decoding="async"></button><button class="phone" type="button"
+                            data-screen="activity-list" aria-label="Perbesar Daftar aktivitas"><img
+                                src="assets/screens/activity-list.webp" alt="Prototipe Daftar aktivitas SARA"
+                                width="780" height="1688" fetchpriority=high decoding="async"></button><button
+                            class="phone" type="button" data-screen="activity-detail"
+                            aria-label="Perbesar Detail aktivitas"><img src="assets/screens/activity-detail.webp"
+                                alt="Prototipe Detail aktivitas SARA" width="780" height="1688" fetchpriority=high
+                                decoding="async"></button></div>
+                </div>
+            </div>
+        </section>
+        <section id="fitur" class="wrap features" aria-label="Fitur utama">
+            <article class="feature">
+                <div class="feature-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="5" width="18" height="16" rx="2" />
+                        <path d="M16 3v4M8 3v4M3 10h18" />
+                    </svg></div>
+                <div>
+                    <h2>Kelola Aktivitas</h2>
+                    <p>Rencanakan, catat, dan pantau semua aktivitasmu dalam satu tempat.</p>
+                </div>
+            </article>
+            <article class="feature">
+                <div class="feature-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" />
+                    </svg></div>
+                <div>
+                    <h2>Pengingat Cerdas</h2>
+                    <p>Atur waktu pengingat yang fleksibel dan lihat notifikasi dari aktivitasmu.</p>
+                </div>
+            </article>
+            <article class="feature">
+                <div class="feature-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m12 2 9 4v6c0 5-6 9-9 10-3-1-9-5-9-10V6Z" />
+                        <path d="m8 12 3 3 5-6" />
+                    </svg></div>
+                <div>
+                    <h2>Autentikasi Aman</h2>
+                    <p>Verifikasi email OTP dan kelola keamanan akunmu, termasuk 2FA.</p>
+                </div>
+            </article>
+            <article class="feature">
+                <div class="feature-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="m12 2 2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6L12 2ZM5 2v4M3 4h4M20 18v4M18 20h4" />
+                    </svg></div>
+                <div>
+                    <h2>Asisten AI SARA</h2>
+                    <p>Ceritakan rencanamu melalui teks, foto, PDF, atau suara. Tinjau sebelum menyimpan.</p>
+                </div>
+            </article>
+        </section>
+        <section class="wrap showcase" aria-labelledby="showcase-title">
+            <div class="showcase-copy">
+                <h2 id="showcase-title">Satu aplikasi, banyak kemudahan</h2>
+                <p>Mulai dari masuk ke akun, mengatur aktivitas, hingga menyusun rencana dengan SARA. Semua dirancang
+                    sederhana, nyaman, dan konsisten</p><a class="btn outline" href="#cara-kerja"><svg class="icon"
+                        aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m8 5 12 7-12 7Z" />
+                    </svg> Lihat Demo Lengkap</a>
+            </div>
+            <div class="showcase-screens"><button class="screen-tile" type="button" data-screen="login"
+                    aria-label="Perbesar Masuk"><img src="assets/screens/login.webp" alt="Prototipe Masuk SARA"
+                        width="780" height="1688" loading=lazy decoding="async"><span>Masuk</span></button><button
+                    class="screen-tile" type="button" data-screen="activity-list" aria-label="Perbesar Aktivitas"><img
+                        src="assets/screens/activity-list.webp" alt="Prototipe Aktivitas SARA" width="780" height="1688"
+                        loading=lazy decoding="async"><span>Aktivitas</span></button><button class="screen-tile"
+                    type="button" data-screen="activity-create" aria-label="Perbesar Tambah aktivitas"><img
+                        src="assets/screens/activity-create.webp" alt="Prototipe Tambah aktivitas SARA" width="780"
+                        height="1688" loading=lazy decoding="async"><span>Tambah aktivitas</span></button><button
+                    class="screen-tile" type="button" data-screen="ai-planning" aria-label="Perbesar Asisten SARA"><img
+                        src="assets/screens/ai-planning.webp" alt="Prototipe Asisten SARA SARA" width="780"
+                        height="1688" loading=lazy decoding="async"><span>Asisten SARA</span></button><button
+                    class="screen-tile" type="button" data-screen="reminder" aria-label="Perbesar Pengingat"><img
+                        src="assets/screens/reminder.webp" alt="Prototipe Pengingat SARA" width="780" height="1688"
+                        loading=lazy decoding="async"><span>Pengingat</span></button></div>
+        </section>
+        <section id="cara-kerja" class="wrap how" aria-labelledby="how-title">
+            <div class="section-intro">
+                <h2 id="how-title">Dari rencana, menjadi jadwal.</h2>
+                <p>Tiga langkah sederhana, kamu tetap memegang kendali.</p>
+            </div>
+            <div class="demo-layout">
+                <div class="demo-steps" role="group" aria-label="Langkah demo"><button class="demo-step selected"
+                        type="button" data-step="0" aria-pressed="true"><span
+                            class="step-no">01</span><span><strong>Ceritakan rencanamu</strong><small>Tulis, ucapkan,
+                                atau kirim berkas. SARA membantu memahami instruksi.</small></span><svg class="icon"
+                            aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m9 18 6-6-6-6" />
+                        </svg></button><button class="demo-step" type="button" data-step="1" aria-pressed="false"><span
+                            class="step-no">02</span><span><strong>Tinjau dan koreksi</strong><small>Lengkapi informasi,
+                                periksa waktu dan pratinjau sebelum menyimpan.</small></span><svg class="icon"
+                            aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m9 18 6-6-6-6" />
+                        </svg></button><button class="demo-step" type="button" data-step="2" aria-pressed="false"><span
+                            class="step-no">03</span><span><strong>Konfirmasi jadwal</strong><small>Simpan aktivitas
+                                yang telah disetujui dan lihat hasilnya.</small></span><svg class="icon"
+                            aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m9 18 6-6-6-6" />
+                        </svg></button>
+                    <div class="demo-note"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m12 2 9 4v6c0 5-6 9-9 10-3-1-9-5-9-10V6Z" />
+                            <path d="m8 12 3 3 5-6" />
+                        </svg> Demo visual berdasarkan Figcraft. Tidak mengirim data ke layanan AI.</div>
+                </div>
+                <div class="demo-visual">
+                    <div class="demo-phone"><img id="demo-image" src="assets/screens/ai-planning.webp" width="780"
+                            height="1688" loading="lazy" alt="Layar awal Planning Agent SARA"></div>
+                    <div class="demo-description" aria-live="polite"><span class="kicker" id="demo-index">LANGKAH 1 DARI
+                            3</span>
+                        <h3 id="demo-title">Ceritakan rencanamu</h3>
+                        <p id="demo-text">Mulai dari satu pesan, misalnya “Belajar algoritma besok jam 10.00”.</p>
+                        <button class="text-btn" type="button" id="demo-next">Langkah berikutnya <svg class="icon"
+                                aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 12h14m-6-6 6 6-6 6" />
+                            </svg></button>
+                    </div>
+                </div>
+            </div>
+            <div class="more-screens">
+                <h3>Kenali percakapan SARA</h3>
+                <div class="more-grid"><button class="screen-tile" type="button" data-screen="ai-conversations"
+                        aria-label="Perbesar Daftar percakapan"><img src="assets/screens/ai-conversations.webp"
+                            alt="Prototipe Daftar percakapan SARA" width="780" height="1688" loading=lazy
+                            decoding="async"><span>Daftar percakapan</span></button><button class="screen-tile"
+                        type="button" data-screen="ai-clarify" aria-label="Perbesar Klarifikasi"><img
+                            src="assets/screens/ai-clarify.webp" alt="Prototipe Klarifikasi SARA" width="780"
+                            height="1688" loading=lazy decoding="async"><span>Klarifikasi</span></button><button
+                        class="screen-tile" type="button" data-screen="ai-draft"
+                        aria-label="Perbesar Pratinjau draft"><img src="assets/screens/ai-draft.webp"
+                            alt="Prototipe Pratinjau draft SARA" width="780" height="1688" loading=lazy
+                            decoding="async"><span>Pratinjau draft</span></button><button class="screen-tile"
+                        type="button" data-screen="ai-saved" aria-label="Perbesar Jadwal tersimpan"><img
+                            src="assets/screens/ai-saved.webp" alt="Prototipe Jadwal tersimpan SARA" width="780"
+                            height="1688" loading=lazy decoding="async"><span>Jadwal tersimpan</span></button><button
+                        class="screen-tile" type="button" data-screen="history" aria-label="Perbesar Riwayat"><img
+                            src="assets/screens/history.webp" alt="Prototipe Riwayat SARA" width="780" height="1688"
+                            loading=lazy decoding="async"><span>Riwayat</span></button><button class="screen-tile"
+                        type="button" data-screen="settings" aria-label="Perbesar Pengaturan"><img
+                            src="assets/screens/settings.webp" alt="Prototipe Pengaturan SARA" width="780" height="1688"
+                            loading=lazy decoding="async"><span>Pengaturan</span></button></div>
+            </div>
+        </section>
+        <section id="tentang" class="about">
+            <div class="wrap about-grid">
+                <div>
+                    <h2>Ruang untuk hari yang lebih teratur.</h2>
+                    <p>Smart Assistant for Responsive Automation adalah asisten produktivitas yang dikembangkan sebagai
+                        proyek Tugas Besar mahasiswa Universitas Telkom. SARA menggabungkan pengelolaan aktivitas dengan
+                        bantuan AI yang tetap memerlukan persetujuan pengguna.</p>
+                    <p class="muted">SARA Mobile v1.0.0 rilis stabil pertama tim, tersedia untuk pengujian end-to-end
+                        melalui Firebase App Distribution.</p><a class="btn primary"
+                        href="https://appdistribution.firebase.google.com/testerapps/1:828588796524:android:674e24a5fc56f6b320c649/releases/50hdf5uqon3u0?utm_source=firebase-console"
+                        target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" />
+                        </svg>Coba SARA v1.0.0</a>
+                </div><img src="assets/illustrations/notebook.webp" width="1376" height="768" loading="lazy"
+                    alt="Ilustrasi buku rencana dan dedaunan SARA">
+            </div>
+        </section>
+        <section id="faq" class="wrap faq">
+            <div class="section-intro">
+                <h2>Pertanyaan yang sering diajukan</h2>
+                <p>Informasi untuk mulai menggunakan versi tester SARA.</p>
+            </div>
+            <div class="faq-list">
+                <details>
+                    <summary>Bagaimana cara mengunduh SARA?<span aria-hidden="true">+</span></summary>
+                    <p>Buka tombol Download Aplikasi pada perangkat Android. Masuk menggunakan akun Google yang telah
+                        diundang sebagai tester di Firebase App Distribution, lalu ikuti petunjuk pemasangan.</p>
+                </details>
+                <details>
+                    <summary>Apakah SARA tersedia di Google Play atau App Store?<span aria-hidden="true">+</span>
+                    </summary>
+                    <p>Rilis v1.0.0 saat ini dibagikan kepada tester Android melalui Firebase App Distribution. Belum
+                        ada tautan resmi Google Play atau App Store yang disediakan.</p>
+                </details>
+                <details>
+                    <summary>Apakah AI langsung menyimpan jadwal saya?<span aria-hidden="true">+</span></summary>
+                    <p>Tidak. SARA membantu menyusun kandidat aktivitas, meminta klarifikasi jika perlu, dan menampilkan
+                        pratinjau. Kamu tetap memilih dan mengonfirmasi jadwal sebelum disimpan.</p>
+                </details>
+                <details>
+                    <summary>Bisakah saya menggunakan foto, PDF, atau suara?<span aria-hidden="true">+</span></summary>
+                    <p>Ya, rilis mobile v1.0.0 mendukung masukan foto, dokumen PDF, dan suara untuk membantu menyusun
+                        rencana. Tinjau hasil ekstraksi sebelum melanjutkan.</p>
+                </details>
+                <details>
+                    <summary>Apa batasan rilis ini?<span aria-hidden="true">+</span></summary>
+                    <p>Pencarian percakapan dan pemuatan riwayat masih memiliki batasan backend. Inbox notifikasi saat
+                        ini berisi reminder saja. Rilis ini tersedia untuk pengujian end-to-end.</p>
+                </details>
+                <details>
+                    <summary>Mengapa saya tidak bisa mengakses halaman unduhan?<span aria-hidden="true">+</span>
+                    </summary>
+                    <p>Pastikan akun Google yang digunakan adalah akun yang telah mendapat akses tester dan rilis masih
+                        tersedia. Hubungi tim SARA untuk meminta undangan apabila diperlukan.</p>
+                </details>
+            </div>
+        </section>
+        <section class="wrap final-cta">
+            <div>
+                <h2>Mulai dari satu rencana.</h2>
+                <p>Unduh aplikasi di Android melalui akses tester Firebase.</p>
+            </div><a class="btn primary"
+                href="https://appdistribution.firebase.google.com/testerapps/1:828588796524:android:674e24a5fc56f6b320c649/releases/50hdf5uqon3u0?utm_source=firebase-console"
+                target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" />
+                </svg>Download Aplikasi</a>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap footer-row"><a class="brand" href="#beranda" aria-label="SARA — Beranda"><img
+                    src="assets/logo.svg" width="35" height="35" alt=""><span>SARA</span></a><span
+                class="footer-tag">Atur aktivitas, lebih teratur.</span>
+            <nav aria-label="Navigasi footer"><a href="#beranda">Beranda</a><a href="#fitur">Fitur</a><a
+                    href="#cara-kerja">Cara Kerja</a><a href="#tentang">Tentang SARA</a><a href="#faq">FAQ</a></nav>
+            <span>© 2026 Tim SARA</span>
+        </div>
+        <a class="wrap footer-bottom" href="https://firebase.google.com/docs/app-distribution/get-set-up-as-a-tester" target="_blank"
+                rel="noopener noreferrer">Panduan tester Firebase </a>
+    </footer>
+    <dialog id="screen-dialog" aria-labelledby="screen-title">
+        <div class="dialog-top">
+            <h2 id="screen-title">Pratinjau SARA</h2><button class="close" type="button"
+                aria-label="Tutup pratinjau"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m6 6 12 12M18 6 6 18" />
+                </svg></button>
+        </div><img id="lightbox-image" src="assets/screens/splash.webp" width="780" height="1688"
+            alt="Pratinjau desain SARA">
+        <p>Pratinjau desain, bukan aplikasi yang sedang berjalan.</p>
+    </dialog>
+</body>
+
+</html>
