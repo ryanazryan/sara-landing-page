@@ -1,6 +1,6 @@
 # SARA Landing Page
 
-Landing page statis untuk SARA Mobile v1.0.0, dengan HTML semantik, CSS responsif, JavaScript native, dan aset lokal. Tidak membutuhkan Node, npm, backend, atau environment secret. CTA menuju rilis Firebase App Distribution tester Android yang diberikan tim. Tidak ada klaim listing Google Play / App Store.
+Landing page statis untuk SARA Mobile v1.0.0, dengan HTML semantik, CSS responsif, JavaScript native, dan aset lokal. Tidak membutuhkan Node, npm, backend, atau environment secret. CTA menuju tautan undangan Firebase App Distribution untuk pendaftaran tester Android. Tidak ada klaim listing Google Play / App Store.
 
 ## Preview lokal (Windows / Git Bash)
 
@@ -29,6 +29,6 @@ Referensi: https://vercel.com/docs/builds/configure-a-build , https://vercel.com
 - Logo SVG dibentuk dari tiga vector layer Brand/Symbol Figcraft. Wordmark web ditampilkan sebagai teks.
 - 14 gambar layar dirender ulang dari node/transform/fill/text Figcraft (390 × 844, output 780 × 1688 WebP). Renderer lokal menggunakan font fallback karena font asli Saira dan Source Sans 3 tidak tersedia. Efek Figma/auto-layout, font dan wrapping dapat berbeda; bukan export native Figma dan bukan screenshot aplikasi aktual.
 - Demo adalah walkthrough visual, bukan chatbot live. Preview gambar bisa diperbesar. Tidak mengirim pesan ke Gemini, tidak mengakses data akun, tidak mengumpulkan informasi pengunjung.
-- Link Firebase memerlukan akun tester yang berhak. Tim harus mengganti link saat rilis berubah/kedaluwarsa. Link tersimpan di anchor CTA pada index.html.
+- Keempat CTA unduhan di `index.html` memakai [tautan undangan tester Android](https://appdistribution.firebase.dev/i/67f7562fd7715eb6). Pengunjung mendaftarkan email, membuka undangan di HP Android, login Google, dan mengikuti petunjuk instalasi. Ini bukan tautan unduhan APK langsung.
 - Informasi rilis dan batasan berdasarkan pengumuman tim. Belum ada dokumen legal publik yang disetujui, kontak resmi, atau link store yang diberikan; tidak dibuat tautan palsu. Tambahkan halaman privacy/terms yang disetujui tim sebelum publikasi umum.
 - Source code dan uji lokal tidak berarti domain sudah terhubung atau rilis Firebase sudah diuji dengan akun tester.
